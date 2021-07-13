@@ -12,3 +12,16 @@
 
 ###### NOTE: The codes presented here were tailored to be used on our server, thus some level of adaptation is required to run these codes elsewhere. 
 #
+
+* [**1. Data Access**](https://github.com/layka-pacheco/KryptolebiasGenomics/wiki/1.-Data-Access)
+* [**2. Genome Editing**](https://github.com/layka-pacheco/KryptolebiasGenomics/wiki/2.-Genome-Editing)
+* [**3. Genome-Indexing**](https://github.com/layka-pacheco/KryptolebiasGenomics/wiki/3.-Genome-Indexing)
+* [**4. Mapping of msGBS Samples**](https://github.com/layka-pacheco/KryptolebiasGenomics/wiki/4.-Mapping-of-msGBS-Samples)
+* [**5. Additional Genomes Processing and Mapping**](https://github.com/layka-pacheco/KryptolebiasGenomics/wiki/5.-Additional-Genomes-Processing-and-Mapping)
+* [**6. Global Depth Distribution**](https://github.com/layka-pacheco/KryptolebiasGenomics/wiki/6.-Global-Depth-Distribution)
+* [**7. Creation of Specific Datasets**](https://github.com/layka-pacheco/KryptolebiasGenomics/wiki/7.-Creation-of-Specific-Datasets)
+* [**8. Heterozygosity Calculation**](https://github.com/layka-pacheco/KryptolebiasGenomics/wiki/8.-Heterozygosity-Calculation)
+* [**9. Phylogenetic Reconstruction**](https://github.com/layka-pacheco/KryptolebiasGenomics/wiki/9.-Phylogenetic-Reconstruction)
+* [**10. Multidimensional Scaling**](https://github.com/layka-pacheco/KryptolebiasGenomics/wiki/10.-Multidimensional-Scaling)
+* [**11. Estimation of Individual Ancestries**](https://github.com/layka-pacheco/KryptolebiasGenomics/wiki/11.-Estimation-of-Individual-Ancestries)
+***
