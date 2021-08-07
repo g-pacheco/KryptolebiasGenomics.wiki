@@ -12,6 +12,8 @@
 * [**10. Multidimensional Scaling**](https://github.com/layka-pacheco/KryptolebiasGenomics/wiki/10.-Multidimensional-Scaling)
 * [**11. Estimation of Individual Ancestries**](https://github.com/layka-pacheco/KryptolebiasGenomics/wiki/11.-Estimation-of-Individual-Ancestries)
 * [**12. Introgression Analysis**](https://github.com/g-pacheco/KryptolebiasGenomics/wiki/12.-Introgression-Analysis)
+  * [**12.1. 3 Species**](https://github.com/g-pacheco/KryptolebiasGenomics/wiki/12.-Introgression-Analysis#121-3-species)
+  * [**12.2. 4 Species**](https://github.com/g-pacheco/KryptolebiasGenomics/wiki/12.-Introgression-Analysis#122-4-species)
 * [**13. Fst**](https://github.com/g-pacheco/KryptolebiasGenomics/wiki/13.-Fst)
 
 
