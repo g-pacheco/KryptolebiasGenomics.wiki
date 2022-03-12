@@ -15,7 +15,6 @@
   * [**12.1. 3 Species**](https://github.com/g-pacheco/KryptolebiasGenomics/wiki/12.-Introgression-Analysis#121-3-species)
   * [**12.2. 4 Species**](https://github.com/g-pacheco/KryptolebiasGenomics/wiki/12.-Introgression-Analysis#122-4-species)
 * [**13. Fst**](https://github.com/g-pacheco/KryptolebiasGenomics/wiki/13.-Fst)
-* [**14. TEST1**](https://github.com/g-pacheco/KryptolebiasGenomics/wiki/TEST1)
 
 
 
