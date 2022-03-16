@@ -6,6 +6,7 @@
 * [**4. Mapping of msGBS Samples**](https://github.com/layka-pacheco/KryptolebiasGenomics/wiki/4.-Mapping-of-msGBS-Samples)
 * [**5. Additional Genomes Processing and Mapping**](https://github.com/layka-pacheco/KryptolebiasGenomics/wiki/5.-Additional-Genomes-Processing-and-Mapping)
 * [**6. Global Depth Distribution**](https://github.com/layka-pacheco/KryptolebiasGenomics/wiki/6.-Global-Depth-Distribution)
+* [**6. mtDNA phylogeny**](https://github.com/layka-pacheco/KryptolebiasGenomics/wiki/6.mtDNA-Phylogeny)
 * [**7. Creation of Specific Datasets**](https://github.com/layka-pacheco/KryptolebiasGenomics/wiki/7.-Creation-of-Specific-Datasets)
 * [**8. Heterozygosity Calculation**](https://github.com/layka-pacheco/KryptolebiasGenomics/wiki/8.-Heterozygosity-Calculation)
 * [**9. Phylogenetic Reconstruction**](https://github.com/layka-pacheco/KryptolebiasGenomics/wiki/9.-Phylogenetic-Reconstruction)
