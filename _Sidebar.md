@@ -7,7 +7,7 @@
 * [**5. Additional Genomes Processing and Mapping**](https://github.com/g-pacheco/KryptolebiasGenomics/wiki/5.-Additional-Genomes-Processing-and-Mapping)
 * [**6. Global Depth Distribution**](https://github.com/g-pacheco/KryptolebiasGenomics/wiki/6.-Global-Depth-Distribution)
 * [**7. mtDNA phylogeny**](https://github.com/layka-pacheco/KryptolebiasGenomics/wiki/6.-mtDNA-Phylogeny)
-* [**8. Creation of Specific Datasets**](https://github.com/g-pacheco/KryptolebiasGenomics/wiki/7.-Creation-of-Specific-Datasets)
+* [**8. 7. Nuclear Genome Datasets**](https://github.com/g-pacheco/KryptolebiasGenomics/wiki/7.-Creation-of-Specific-Datasets)
 * [**9. Phylogenetic Reconstruction**](https://github.com/g-pacheco/KryptolebiasGenomics/wiki/9.-Phylogenetic-Reconstruction)
 * [**10. Heterozygosity Calculation**](https://github.com/g-pacheco/KryptolebiasGenomics/wiki/XX.-Heterozygosity-Calculation)
 * [**11. Multidimensional Scaling**](https://github.com/g-pacheco/KryptolebiasGenomics/wiki/10.-Multidimensional-Scaling)
