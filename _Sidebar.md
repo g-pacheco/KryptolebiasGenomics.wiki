@@ -1,4 +1,4 @@
-* [**KG--Pipeline**](https://github.com/layka-pacheco/KryptolebiasGenomics/wiki)  
+* [**KG--Pipeline**](https://github.com/g-pacheco/KryptolebiasGenomics/wiki)  
 #
 * [**1. Data Access**](https://github.com/layka-pacheco/KryptolebiasGenomics/wiki/1.-Data-Access)
 * [**2. Genome Editing**](https://github.com/layka-pacheco/KryptolebiasGenomics/wiki/2.-Genome-Editing)
