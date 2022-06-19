@@ -21,12 +21,13 @@
 * [**6. Global Depth Distribution**](https://github.com/g-pacheco/KryptolebiasGenomics/wiki/6.-Global-Depth-Distribution)
 * [**7. mtDNA phylogeny**](https://github.com/g-pacheco/KryptolebiasGenomics/wiki/6.-mtDNA-Phylogeny)
 * [**8. Nuclear Genome Datasets**](https://github.com/g-pacheco/KryptolebiasGenomics/wiki/7.-Creation-of-Specific-Datasets)
-* [**9. Heterozygosity Calculation**](https://github.com/g-pacheco/KryptolebiasGenomics/wiki/8.-Heterozygosity-Calculation)
-* [**10. Phylogenetic Reconstruction**](https://github.com/g-pacheco/KryptolebiasGenomics/wiki/9.-Phylogenetic-Reconstruction)
+* [**9. Phylogenetic Reconstruction**](https://github.com/g-pacheco/KryptolebiasGenomics/wiki/9.-Phylogenetic-Reconstruction)
+* [**10. Reticulation Analysis**]https://github.com/g-pacheco/KryptolebiasGenomics/wiki/10.-Reticulation-Analysis
 * [**11. Multidimensional Scaling**](https://github.com/g-pacheco/KryptolebiasGenomics/wiki/10.-Multidimensional-Scaling)
 * [**12. Estimation of Individual Ancestries**](https://github.com/g-pacheco/KryptolebiasGenomics/wiki/11.-Estimation-of-Individual-Ancestries)
 * [**13. Introgression Analysis**](https://github.com/g-pacheco/KryptolebiasGenomics/wiki/12.%20Introgression%20Analysis)
   * [**13.1. 3 Species**](https://github.com/g-pacheco/KryptolebiasGenomics/wiki/12.-Introgression-Analysis#121-3-species)
   * [**13.2. 4 Species**](https://github.com/g-pacheco/KryptolebiasGenomics/wiki/12.-Introgression-Analysis#122-4-species)
 * [**14. Fst**](https://github.com/g-pacheco/KryptolebiasGenomics/wiki/13.-Fst)
+* [**XX. Heterozygosity Calculation**](https://github.com/g-pacheco/KryptolebiasGenomics/wiki/8.-Heterozygosity-Calculation)
 ***
