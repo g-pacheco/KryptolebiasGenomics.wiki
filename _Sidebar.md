@@ -16,7 +16,7 @@
   * [**8.6. Dataset VI**](https://github.com/g-pacheco/KryptolebiasGenomics/wiki/8.-Nuclear-Genome-Datasets#86-dataset-vi)
   * [**8.7. Dataset VII**](https://github.com/g-pacheco/KryptolebiasGenomics/wiki/8.-Nuclear-Genome-Datasets#87-dataset-vii)
 * [**9. Phylogenetic Reconstruction**](https://github.com/g-pacheco/KryptolebiasGenomics/wiki/9.-Phylogenetic-Reconstruction)
-* [10. Reticulation Analysis]https://github.com/g-pacheco/KryptolebiasGenomics/wiki/10.-Reticulation-Analysis
+* [10. Reticulation Analysis](https://github.com/g-pacheco/KryptolebiasGenomics/wiki/10.-Reticulation-Analysis)
 * [**XX. Heterozygosity Calculation**](https://github.com/g-pacheco/KryptolebiasGenomics/wiki/XX.-Heterozygosity-Calculation)
 * [**XX. Multidimensional Scaling**](https://github.com/g-pacheco/KryptolebiasGenomics/wiki/10.-Multidimensional-Scaling)
 * [**XX. Estimation of Individual Ancestries**](https://github.com/g-pacheco/KryptolebiasGenomics/wiki/11.-Estimation-of-Individual-Ancestries)
