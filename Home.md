@@ -22,7 +22,7 @@
 * [**7. mtDNA phylogeny**](https://github.com/g-pacheco/KryptolebiasGenomics/wiki/6.-mtDNA-Phylogeny)
 * [**8. Nuclear Genome Datasets**](https://github.com/g-pacheco/KryptolebiasGenomics/wiki/7.-Creation-of-Specific-Datasets)
 * [**9. Phylogenetic Reconstruction**](https://github.com/g-pacheco/KryptolebiasGenomics/wiki/9.-Phylogenetic-Reconstruction)
-* [**10. Reticulation Analysis**]https://github.com/g-pacheco/KryptolebiasGenomics/wiki/10.-Reticulation-Analysis
+* [**10. Reticulation Analysis**](https://github.com/g-pacheco/KryptolebiasGenomics/wiki/10.-Reticulation-Analysis)
 * [**11. Multidimensional Scaling**](https://github.com/g-pacheco/KryptolebiasGenomics/wiki/10.-Multidimensional-Scaling)
 * [**12. Estimation of Individual Ancestries**](https://github.com/g-pacheco/KryptolebiasGenomics/wiki/11.-Estimation-of-Individual-Ancestries)
 * [**13. Introgression Analysis**](https://github.com/g-pacheco/KryptolebiasGenomics/wiki/12.%20Introgression%20Analysis)
