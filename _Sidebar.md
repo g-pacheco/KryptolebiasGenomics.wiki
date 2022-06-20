@@ -1,6 +1,6 @@
 * [**KG--Pipeline**](https://github.com/g-pacheco/KryptolebiasGenomics/wiki)  
 #
-* [**1. Data Access**](https://github.com/g-pacheco/KryptolebiasGenomics/wiki/1.-Data-Access)
+* [**1. Data Access**](https://github.com/g-pacheco/KryptolebiasGenomics/wiki/01.-Data-Access)
 * [**2. Genome Editing**](https://github.com/g-pacheco/KryptolebiasGenomics/wiki/2.-Genome-Editing)
 * [**3. Genome Indexing**](https://github.com/g-pacheco/KryptolebiasGenomics/wiki/3.-Genome-Indexing)
 * [**4. Mapping of msGBS Samples**](https://github.com/g-pacheco/KryptolebiasGenomics/wiki/4.-Mapping-of-msGBS-Samples)
