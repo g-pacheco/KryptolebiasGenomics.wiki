@@ -11,9 +11,8 @@
 - All scripts and downstream datasets are readily available from this repository.
 - Associated files for each analysis can be found [here](https://github.com/g-pacheco/KryptolebiasGenomics/tree/main/KG--Pipeline/KG--AssociatedFiles).
 
-###### NOTE: The codes presented here were tailored to be used on our server, thus some level of adaptation is required to run these codes elsewhere. 
-#
-* [**KG--Pipeline**](https://github.com/g-pacheco/KryptolebiasGenomics/wiki)  
+###### NOTE: The codes presented here were tailored to be used on our server, thus some level of adaptation is required to run these codes elsewhere.
+ 
 #
 * [**01. Data Access**](https://github.com/g-pacheco/KryptolebiasGenomics/wiki/01.-Data-Access)
 * [**02. Genome Editing**](https://github.com/g-pacheco/KryptolebiasGenomics/wiki/02.-Genome-Editing)
