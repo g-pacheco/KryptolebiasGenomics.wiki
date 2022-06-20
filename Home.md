@@ -9,7 +9,7 @@
 
 - Please navigate through the individual pages for detailed information on specific analyses.
 - All scripts and downstream datasets are readily available from this repository.
-- Associated files for each analysis can be found [here](XXXX).
+- Associated files for each analysis can be found [here](https://github.com/g-pacheco/KryptolebiasGenomics/tree/main/KG--Pipeline/KG--AssociatedFiles).
 
 ###### NOTE: The codes presented here were tailored to be used on our server, thus some level of adaptation is required to run these codes elsewhere. 
 #
