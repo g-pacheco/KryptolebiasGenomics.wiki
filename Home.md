@@ -5,6 +5,7 @@
 
 > Documentation outlining the pipeline's workflow.  
 > Please, contact **Waldir M. Berbel-Filho** (waldirmbf@gmail.com) should any questions arise.
+> Associated files for the analysis can be found [here](XXXX).
 ***
 
 - Please navigate through the individual pages for detailed information on specific analyses.
