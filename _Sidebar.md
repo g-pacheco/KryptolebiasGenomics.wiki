@@ -19,13 +19,6 @@
 * [**10. Reticulation Analysis**](https://github.com/g-pacheco/KryptolebiasGenomics/wiki/10.-Reticulation-Analysis)
 * [**11. Introgression Analysis**](https://github.com/g-pacheco/KryptolebiasGenomics/wiki/11.-Introgression-Analysis)
 * [**12. Genetic structure**](https://github.com/g-pacheco/KryptolebiasGenomics/wiki/12.Genetic-structure-of-mangrove-killifishes)
-* [**XX. Heterozygosity Calculation**](https://github.com/g-pacheco/KryptolebiasGenomics/wiki/XX.-Heterozygosity-Calculation)
-* [**XX. Multidimensional Scaling**](https://github.com/g-pacheco/KryptolebiasGenomics/wiki/10.-Multidimensional-Scaling)
-* [**XX. Estimation of Individual Ancestries**](https://github.com/g-pacheco/KryptolebiasGenomics/wiki/11.-Estimation-of-Individual-Ancestries)
-* [**XX. Introgression Analysis**](https://github.com/g-pacheco/KryptolebiasGenomics/wiki/12.-Introgression-Analysis)
-  * [**13.1. 3 Species**](https://github.com/g-pacheco/KryptolebiasGenomics/wiki/12.-Introgression-Analysis#121-3-species)
-  * [**13.2. 4 Species**](https://github.com/g-pacheco/KryptolebiasGenomics/wiki/12.-Introgression-Analysis#122-4-species)
-* [**XX. Fst**](https://github.com/g-pacheco/KryptolebiasGenomics/wiki/13.-Fst)
 
 
 
