@@ -5,11 +5,11 @@
 
 > Documentation outlining the pipeline's workflow.  
 > Please, contact **Waldir M. Berbel-Filho** (waldirmbf@gmail.com) should any questions arise.
-> Associated files for the analysis can be found [here](XXXX).
 ***
 
 - Please navigate through the individual pages for detailed information on specific analyses.
-- All scripts and downstream datasets are readily available from this repository. 
+- All scripts and downstream datasets are readily available from this repository.
+- Associated files for each analysis can be found [here](XXXX).
 
 ###### NOTE: The codes presented here were tailored to be used on our server, thus some level of adaptation is required to run these codes elsewhere. 
 #
