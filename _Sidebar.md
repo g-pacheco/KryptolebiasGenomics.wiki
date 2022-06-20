@@ -19,7 +19,7 @@
 * [**10. Reticulation Analysis**](https://github.com/g-pacheco/KryptolebiasGenomics/wiki/10.-Reticulation-Analysis)
 * [**11. Introgression Analysis**](https://github.com/g-pacheco/KryptolebiasGenomics/wiki/11.-Introgression-Analysis)
 * [**12. Genetic structure**](https://github.com/g-pacheco/KryptolebiasGenomics/wiki/12.Genetic-structure-of-mangrove-killifishes)
-
+* [**13. Patterns of allele distribution**](https://github.com/g-pacheco/KryptolebiasGenomics/wiki/13.-Patterns-of-Allele-distribution)
 
 
 
