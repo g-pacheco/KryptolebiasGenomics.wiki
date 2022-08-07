@@ -1,7 +1,7 @@
 
 # _Kryptolebias Genomics_ | Pipeline
 
-#### **George Pacheco** [![Foo](https://github.com/g-pacheco/KryptolebiasGenomics/blob/main/KG--Pipeline/KG--GitHubAuxiliaryFiles/ORCIDGreenRoundIcon.png)](https://orcid.org/0000-0002-9367-6813) **Waldir M. Berbel-Filho** [![Foo](https://github.com/g-pacheco/KryptolebiasGenomics/blob/main/KG--Pipeline/KG--GitHubAuxiliaryFiles/ORCIDGreenRoundIcon.png)](https://orcid.org/0000-0001-6991-4685)
+#### **Waldir M. Berbel-Filho** [![Foo](https://github.com/g-pacheco/KryptolebiasGenomics/blob/main/KG--Pipeline/KG--GitHubAuxiliaryFiles/ORCIDGreenRoundIcon.png)](https://orcid.org/0000-0001-6991-4685) **George Pacheco** [![Foo](https://github.com/g-pacheco/KryptolebiasGenomics/blob/main/KG--Pipeline/KG--GitHubAuxiliaryFiles/ORCIDGreenRoundIcon.png)](https://orcid.org/0000-0002-9367-6813)
 
 > Documentation outlining the pipeline's workflow.  
 > Please, contact **Waldir M. Berbel-Filho** (waldirmbf@gmail.com) should any questions arise.
