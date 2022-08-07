@@ -8,7 +8,7 @@
 * [**06. Global Depth Distribution**](https://github.com/g-pacheco/KryptolebiasGenomics/wiki/06.-Global-Depth-Distribution)
 * [**07. mtDNA phylogeny**](https://github.com/g-pacheco/KryptolebiasGenomics/wiki/07.-mtDNA-phylogeny)
 * [**08. Nuclear Genome Datasets**](https://github.com/g-pacheco/KryptolebiasGenomics/wiki/08.-Nuclear-Genome-Datasets)
-  * [**8.0. Dataset I**](https://github.com/g-pacheco/KryptolebiasGenomics/wiki/08.-Nuclear-Genome-Datasets#80-dataset-i)
+  * [**8.1. Dataset I**](https://github.com/g-pacheco/KryptolebiasGenomics/wiki/08.-Nuclear-Genome-Datasets#81-dataset-i)
   * [**8.2. Dataset II**](https://github.com/g-pacheco/KryptolebiasGenomics/wiki/08.-Nuclear-Genome-Datasets#82-dataset-ii)
   * [**8.3. Dataset III**](https://github.com/g-pacheco/KryptolebiasGenomics/wiki/08.-Nuclear-Genome-Datasets#83-dataset-iii)
   * [**8.4. Dataset IV**](https://github.com/g-pacheco/KryptolebiasGenomics/wiki/08.-Nuclear-Genome-Datasets#84-dataset-iv)
